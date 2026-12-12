@@ -1,8 +1,7 @@
 {
- "updatedAt": "2026-12-11T19:20:57.385Z",
+ "updatedAt": "2026-12-12T11:29:23.187Z",
  "source": "Resmî Gazete – Çeşitli İlânlar",
  "days": [
-  "2026-11-20",
   "2026-11-21",
   "2026-11-22",
   "2026-11-23",
@@ -23,20 +22,60 @@
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
-  "2026-12-11"
+  "2026-12-11",
+  "2026-12-12"
  ],
  "ads": [
   {
-   "id": "rg-20261211-12",
-   "institution": "Antalya Belek Üniversitesi Rektörlüğü",
-   "title": "Öğretim Üyesi Alım İlanı",
-   "city": "Antalya",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-12.pdf",
-   "publishedAt": "2026-12-11",
-   "deadline": "2026-12-11",
-   "deadlineEstimated": false,
+   "id": "rg-20261212-1",
+   "institution": "İçişleri Bakanlığı",
+   "title": "Süre Uzatım İlanı",
+   "city": "Tüm Türkiye",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-1.pdf",
+   "publishedAt": "2026-12-12",
+   "deadline": "2026-12-26",
+   "deadlineEstimated": true,
    "positions": null,
-   "text": "Öğretim Üyesi (profesör, doçent, doktor öğretim üyesi) olarak personel alım ilanı; Üniversitemizin aşağıda Tablo1’de belirtilen birimlerine 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen genel şartları taşıyan, 2547 sayılı Yükseköğretim Kanunu ile Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Antalya Belek Üniversitesi Akademik Yükseltme ve Atama Yönergesi’nde belirtilen asgari niteliklere sahip, tam zamanlı öğretim üyesi alınacaktır. Profesör kadrosuna müracaat edeceklerin; dilekçeleri ekinde özgeçmiş, noterden tasdikli doçentlik belgesi, yayın listesi ve bilimsel çalışma ve yayınları kapsayan 1 takım dosya ve 6 flaş bellek ile Rektörlüğe, • Her aday başvuru şartlarını sağladığı sadece bir bölüm/programa başvuru yapabilir. • İdarenin uygun görmesi halinde ilanın her aşamasında ilan iptal edilebilir. • Posta ile yapılacak başvuruların son başvuru tarihine kadar başvuru yapılacak ilgili birimin dekanlığına/müdürlüğüne ulaşması gerekmektedir. Postadaki gecikmeler ve ilanda belirtilen süreler içinde yapılmayan başvurular ve eksik belgeli başvurular dikkate alınmayacaktır. • İstenilen belgelerde gerçeğe aykırı beyanda bulunduğu tespit edilenlerin atamalar",
+   "text": "23.11.2026 tarihli 33439 sayılı Resmî Gazete’de aslına uygun olarak yayımlanan, 07-11 Aralık 2026 tarihleri arasında başvuruları alınacak olan 4/B sözleşmeli personel alım ilanının başvuru süresi 18 Aralık 2026 tarihi saat 16.00’ya kadar uzatılmıştır. İlanen duyurulur. 1",
+   "source": "Resmî Gazete"
+  },
+  {
+   "id": "rg-20261212-2",
+   "institution": "Aydın Adnan Menderes Üniversitesi Rektörlüğü",
+   "title": "İptal İlanı",
+   "city": "Aydın",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-2.pdf",
+   "publishedAt": "2026-12-12",
+   "deadline": "2026-12-26",
+   "deadlineEstimated": true,
+   "positions": null,
+   "text": "31.12.2019 tarihli ve 30995 sayılı Resmî Gazete’de yayımlanan Araştırma Görevlisi Kadro İlanında yer alan 2 sıra nolu kadro iptal edilmiştir. İktisat Bölümü Lisans Mezunu Olmak. 2 7 1 İlgili Alanda Tezli Yüksek Lisans Yapıyor Olmak. İlan olunur.",
+   "source": "Resmî Gazete"
+  },
+  {
+   "id": "rg-20261212-3",
+   "institution": "Kocaeli Sağlık ve Teknoloji Üniversitesi Rektörlüğü",
+   "title": "Düzeltme İlanı",
+   "city": "Kocaeli",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-3.pdf",
+   "publishedAt": "2026-12-12",
+   "deadline": "2026-12-26",
+   "deadlineEstimated": true,
+   "positions": null,
+   "text": "10.12.2026 tarihli 33456 sayılı Resmi Gazetede aslına uygun olarak yayımlanan Üniversitemiz Mühendislik ve Doğa Bilimleri Fakültesi Bilgisayar Mühendisliği Programı Doktor Öğretim Üyesi kadro ilanı aşağıdaki şekilde düzeltilmiştir. İlan No Birimi Anabilim Dalı/Programı Kadro Ünvanı Adedi Özel Şart Doktorasını Elektronik ve Haberleşme Mühendislik Mühendisliği alanından almış olmak. Bilgisayar Mühendisliği 2026-64 ve Doğa Dr. Öğr. Üyesi 1 Belgelendirmek kaydıyla Yükseköğretim Pr. Bilimleri Fak. kurumlarında ders verme deneyim sahibi olmak. İlan olunur.",
+   "source": "Resmî Gazete"
+  },
+  {
+   "id": "rg-20261212-8",
+   "institution": "Kırklareli Üniversitesi Rektörlüğü",
+   "title": "Öğretim Üyesi Alım İlanı",
+   "city": "Kırklareli",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-8.pdf",
+   "publishedAt": "2026-12-12",
+   "deadline": "2026-12-26",
+   "deadlineEstimated": true,
+   "positions": 6,
+   "text": "Üniversitemiz birimlerinde açık bulunan ve aşağıda bölümleri/anabilim dalları-programları ile unvan ve koşulları belirtilen kadrolara 2547 sayılı Kanun'un ilgili maddeleri ile 657 sayılı Devlet Memurları Kanunu’nun 48. maddesi, Devlet Yükseköğretim Kurumlarında Öğretim Elemanı Norm Kadrolarının Belirlenmesine ve Kullanılmasına İlişkin Yönetmelik, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Üniversitemiz Öğretim Üyeliğine Yükseltilme ve Atanma Kriterlerine göre öğretim üyesi alınacaktır. Başvurular profesör ve doçent kadroları için Rektörlüğümüz Personel Daire Başkanlığına; doktor öğretim üyesi kadroları için ise ilgili Birimlere şahsen veya posta yolu ile yapılacaktır. (Postadaki gecikmelerden dolayı sorumluluk kabul edilmeyecek olup, son başvuru tarihinden sonra gelen başvurular dikkate alınmayacaktır.) Başvuru süresi ilanın Resmi Gazete ’de yayımlandığı tarihten itibaren (yayımlandığı tarih dâhil) 15 (on beş) gündür. Yabancı ülkelerden alınan diplomaların denkliğinin Yükseköğretim Kurulunca ve/veya Üniversitelerarası Kurulca onaylanmış olması gereklidir. Adayların başvurdukları ilanın niteliklerinde belirtilen şartları sağladığını gösteren belgeleri sunmaları gerekmekt",
    "source": "Resmî Gazete"
   },
   {
@@ -1067,32 +1106,6 @@
    "source": "Resmî Gazete"
   },
   {
-   "id": "rg-20261127-10",
-   "institution": "İstanbul Medipol Üniversitesi Rektörlüğü",
-   "title": "Öğretim Üyesi Alım İlanı",
-   "city": "İstanbul",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4-10.pdf",
-   "publishedAt": "2026-11-27",
-   "deadline": "2026-12-11",
-   "deadlineEstimated": false,
-   "positions": 4,
-   "text": "Üniversitemizin aşağıda belirtilen akademik birimlerine; 2547 sayılı Yükseköğretim Kanunu, aylık ve özlük hakları yönünden 4857 sayılı İş Kanunu’nun ilgili maddeleri, Üniversitemiz Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği, Akademik Atama ve Yükseltme Yönergesi (https://kms.kaysis.gov.tr/Home/Kurum/26626960), Akademik Yükseltme ve Atama Yönergesinin Uygulama Esasları uyarınca “Devamlı statüde” öğretim üyesi alınacaktır. İlan edilen kadrolara başvuracak adayların 657 sayılı Devlet Memurları Kanunun 48. Maddesindeki genel şartlarda belirtilen koşulları sağlamış olmaları ve aşağıda belirtilen belgelerle birlikte Doçent kadrosu için; Rektörlük İnsan Kaynakları ve Planlama Daire Başkanlığına, Doktor Öğretim Üyesi kadrosu için ilgili Dekanlığa şahsen başvuru yapmalıdırlar. Başvurular ilanın Resmî Gazete’de yayınlandığı tarihten itibaren 15 (on beş) gündür. İlanda belirtilen kadrolara başvuru için gerekli belge ve bilgilere https://medipol.edu.tr/ universite/genel-sekreterlik/insan-kaynaklari-ve-planlama-dairesi, “Formlar” sekmesinden başvuru dilekçe örneği ve YÖK formatlı özgeçmiş alınabilir. Anabilim Fakülte/Enstitü/ Uzmanlık Kadro Kadro Bölüm Dalı/Bilim Yüksekokul Alanı/Aranı",
-   "source": "Resmî Gazete"
-  },
-  {
-   "id": "rg-20261127-12",
-   "institution": "Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi Rektörlüğü",
-   "title": "Öğretim Üyesi Alım İlanı",
-   "city": "Tüm Türkiye",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4-12.pdf",
-   "publishedAt": "2026-11-27",
-   "deadline": "2026-12-11",
-   "deadlineEstimated": true,
-   "positions": null,
-   "text": "Üniversitemizin aşağıda yazılı birimlerine 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ile Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi hükümlerine göre Öğretim Üyesi alınacaktır. -Adaylar; fotoğraf, kimlik fotokopisi, e-Devlet üzerinden alınan karekodlu lisans, yüksek lisans, doktora mezuniyet belgeleri ile doçentlik belgesi (doçent ve profesörler), erkek adaylar için askerlik durum belgesi, adli sicil belgesi, özgeçmiş ve eserler listesi, karekodlu yabancı dil sınav sonuç belgesi, hizmet belgesi ve bilimsel eserlerinden oluşan elektronik dosyalar ile birlikte Üniversite Bilgi Yönetim Sistemi (ÜBYS) üzerinden (http://ubys.tibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris) çevrim içi başvuru yoluyla müracaat edecektir. -Başvuran adayların 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen şartları taşımaları gerekmektedir. -Herhangi bir kamu kuruluşunda çalışanların (daha önce çalışıp ayrılsalar dahi) e-Devlet üzerinden alacakları “HİTAP Hizmet Belgesini” müracaatlarına eklemeleri gerekmektedir. e-Devletten alınan karekodlu tüm belgeler geçerlidir. -Mürac",
-   "source": "Resmî Gazete"
-  },
-  {
    "id": "rg-20261127-13",
    "institution": "Uşak Üniversitesi Rektörlüğü",
    "title": "Öğretim Üyesi Alım İlanı",
@@ -1103,19 +1116,6 @@
    "deadlineEstimated": false,
    "positions": 7,
    "text": "Üniversitemiz birimlerine 2547 sayılı Kanun, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ile Uşak Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesi (bakınız: https://personel.usak.edu.tr/menu/4303) hükümleri uyarınca öğretim üyesi alınacaktır. 1) Profesör kadrolarına müracaat edecek adaylar; Personel Adayı Formları https://personel.usak.edu.tr/menu/43112 adresinde bulunan öğretim üyesi başvuru formları ve ekleri ile birlikte bilimsel çalışma ve yayınlarını kapsayan 7 (yedi) adet salt okunur USB ile Üniversitemiz Rektörlük Personel Daire Başkanlığına şahsen başvuracaklardır. 2) Doçent kadrolarına müracaat edecek adaylar; Personel Adayı Formları https://personel.usak.edu.tr/menu/43112 adresinde bulunan öğretim üyesi başvuru formları ve ekleri ile birlikte bilimsel çalışma ve yayınlarını kapsayan 5 (beş) adet salt okunur USB ile Üniversitemiz Rektörlük Personel Daire Başkanlığına şahsen başvuracaklardır. 3) Doktor Öğretim Üyesi kadrolarına müracaat edecek adaylar; Personel Adayı Formları https://personel.usak.edu.tr/menu/43112 adresinde bulunan öğretim üyesi başvuru formları ve ekleri ile birlikte bilimsel çalışma ve yayınlarını kapsayan 5 (beş) adet salt okunur U",
-   "source": "Resmî Gazete"
-  },
-  {
-   "id": "rg-20261127-2",
-   "institution": "Niğde ili Bozköy Belediye Başkanlığı",
-   "title": "İptal İlanı",
-   "city": "Niğde",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261127-4-2.pdf",
-   "publishedAt": "2026-11-27",
-   "deadline": "2026-12-11",
-   "deadlineEstimated": true,
-   "positions": null,
-   "text": "08.11.2026 tarihli ve 33424 sayılı Resmî Gazete’de yayımlanan ilk defa atanmak üzere İtfaiye Eri alımı ilanı iptal edilmiştir. İlan Olunur. 12277/1-1",
    "source": "Resmî Gazete"
   },
   {
@@ -1236,19 +1236,6 @@
    "source": "Resmî Gazete"
   },
   {
-   "id": "rg-20261123-7",
-   "institution": "Yozgat Bozok Üniversitesi Rektörlüğü",
-   "title": "Öğretim Üyesi Alım İlanı",
-   "city": "Yozgat",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261123-4-7.pdf",
-   "publishedAt": "2026-11-23",
-   "deadline": "2026-12-11",
-   "deadlineEstimated": false,
-   "positions": null,
-   "text": "Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği, 657 sayılı Devlet Memurları Kanunu’nun 48. Maddesi ve Üniversitemiz Akademik Yükseltilme ve Atanma Yönergesinde belirtilen şartları sağlayanlardan Öğretim Üyesi alınacaktır. Tüm başvurular https://personelbasvuru.bozok.edu.tr/ adresi üzerinden elektronik ortamda e-Devlet şifresi ile alınacak olup, şahsen veya posta yoluyla yapılacak başvurular kabul edilmeyecektir. 1. İlan Tarihi: 23/11/2026-11/12/2026 2. Öğretim Üyesi kadrosuna başvuran adayların 2547 sayılı Yükseköğretim Kanunu’nun 23., 24. ve 26. maddelerinde belirtilen asgari koşulları ile Üniversitemiz Akademik Yükseltilme ve Atanma Yönergesinde belirtilen koşulları sağlamış olmaları gerekir. 3. Eksik belge ile yapılan başvurular kabul edilmeyecektir. 4. İlgili kadrolara müracaat edecek adayların, Üniversitenin aynı tarihte ilana çıktığı veya başvuru takviminde güncelleme yaptığı Öğretim Elemanı pozisyonlarından tek bir kadro ilanına başvuru yapmaları gerekmektedir. Birden fazla pozisyona, kadro ilanına başvuru yapan adayların her iki başvurusu da değerlendirmeye alınmayacaktır. 5. Üniversitemi",
-   "source": "Resmî Gazete"
-  },
-  {
    "id": "rg-20261123-9",
    "institution": "Antalya Belek Üniversitesi Rektörlüğü",
    "title": "Öğretim Üyesi ve Öğretim Üyesi Dışındaki Kadrolara Personel Alım İlanı",
@@ -1259,32 +1246,6 @@
    "deadlineEstimated": false,
    "positions": 2,
    "text": "I. Öğretim Üyesi (profesör, doçent, doktor öğretim üyesi) olarak personel alım ilanı; Üniversitemizin aşağıda Tablo1’de belirtilen birimlerine 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen genel şartları taşıyan, 2547 sayılı Yükseköğretim Kanunu ile Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Antalya Belek Üniversitesi Akademik Yükseltme ve Atama Yönergesi’nde belirtilen asgari niteliklere sahip, tam zamanlı öğretim üyesi alınacaktır. 1- Profesör kadrosuna müracaat edeceklerin; dilekçeleri ekinde özgeçmiş, noterden tasdikli doçentlik belgesi, yayın listesi ve bilimsel çalışma ve yayınları kapsayan 1 takım dosya ve 6 flaş bellek ile Rektörlüğe, 2- Doçentlik kadrosuna müracaat edeceklerin; dilekçeleri ekinde özgeçmiş, noterden tasdikli doçentlik belgesi, yayın listesi ve bilimsel çalışmalarını kapsayan 1 takım dosya ve 4 flaş bellek ile Rektörlüğe, 3- Doktor Öğretim Üyesi kadrosuna müracaat edeceklerin; dilekçeleri ekinde özgeçmiş, doktora veya uzmanlık belgesinin noter tasdikli sureti, bilimsel çalışma ve yayınlarını kapsayan 1 takım dosya ve 4 flaş bellek ile ilgili Fakülte Dekanlığına / Yüksekokul Müdürlüğüne başvurularını yapmaları gerekmektedir.",
-   "source": "Resmî Gazete"
-  },
-  {
-   "id": "rg-20261120-16",
-   "institution": "Abdullah Gül Üniversitesi Rektörlüğü",
-   "title": "Öğretim Üyesi Alım İlanı (2026-05)",
-   "city": "Kayseri",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261120-4-16.pdf",
-   "publishedAt": "2026-11-20",
-   "deadline": "2026-12-24",
-   "deadlineEstimated": false,
-   "positions": null,
-   "text": "Eğitim dili İngilizce olan Üniversitemize; 2547 sayılı Yükseköğretim Kanunu, 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen şartlar ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ile Üniversitemiz Akademik Yükseltilme ve Atanma Yönergesi uyarınca Öğretim Üyesi alınacaktır. Başvuracak adayların Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmeliğin ilgili maddeleri gereğince yabancı dil asgari koşullarını sağlamış olmak şartıyla ilanda belirtilen ve aşağıda ayrıntıları verilen evraklarla birlikte müracaat etmeleri gerekmektedir. İnşaat Mühendislik Mühendisliği Geoteknik Profesör 1 Geoteknik alanında SCI/SCIE kapsamında yer alan Q1 sınıfı dergilerde 1 yayımlanmış makaleleri olmak ve ulusal projelerde yürütücülük yapmış İnşaat Mekanik olmak. Abdullah Gül Üniversitesi Akademik Yükseltilme ve Atanma Fakültesi Mühendisliği Yönergesinin “Hesaplanan yayın ortalaması için bir üst unvan 1 derecesindeki minimum yayın puanı üst limit olarak uygulanır. Profesör Mühendislik Doçent 3 atamalarında ortalama yayın puanı istenen minimum puanın iki katından 2 fazla olamaz” hükmü kapsamında, İnşaat Mühen",
-   "source": "Resmî Gazete"
-  },
-  {
-   "id": "rg-20261120-19",
-   "institution": "İstanbul Üniversitesi-Cerrahpaşa Rektörlüğü",
-   "title": "Öğretim Üyesi Dışındaki Öğretim Elemanı Alım İlanı",
-   "city": "İstanbul",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261120-4-19.pdf",
-   "publishedAt": "2026-11-20",
-   "deadline": "2026-12-15",
-   "deadlineEstimated": false,
-   "positions": null,
-   "text": "Üniversitemizin aşağıda isimleri yazılı birimlerine, 2547 sayılı Yükseköğretim Kanunu’nun ilgili maddeleri, 657 sayılı Devlet Memurları Kanunu’nun 48. maddesi ve “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmeliğin” ilgili maddeleri uyarınca Öğretim Görevlisi (Uygulamalı Birim), Öğretim Görevlisi (Ders Verecek) ve Araştırma Görevlisi alınacaktır. - Araştırma Görevlisi kadrosuna yapılacak atamalar 2547 sayılı Yükseköğretim Kanunu'nun 50/d maddesi uyarınca gerçekleştirilecektir. - Başvurular aşağıda belirtilen tarihlerde Üniversitemiz Akademik Personel Başvuru Sisteminden (APBS) (https://apbs.iuc.edu.tr) çevrimiçi (online) olarak yapılacaktır. Şahsen veya postayla yapılan başvurular kabul edilmeyecektir. - Adaylar yapmış oldukları başvurularını ilanın son başvuru tarih ve saatine kadar güncelleyebilecek ancak ilan bitiş tarih ve saati itibariyle sistem erişime kapatılacağından herhangi bir değişiklik, ekleme veya güncelleme yapamayacaklardır. - Başvuru işlemlerinde tüm sorumluluk adaylara ait olup yanlış/eksik belge yükleme, ilan şartını taşımama, yanlış ilana başvurma g",
    "source": "Resmî Gazete"
   }
  ]
