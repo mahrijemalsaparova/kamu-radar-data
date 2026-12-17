@@ -1,8 +1,7 @@
 {
- "updatedAt": "2026-12-16T14:12:08.637Z",
+ "updatedAt": "2026-12-17T01:54:43.975Z",
  "source": "Resmî Gazete – Çeşitli İlânlar",
  "days": [
-  "2026-11-25",
   "2026-11-26",
   "2026-11-27",
   "2026-11-28",
@@ -23,9 +22,49 @@
   "2026-12-13",
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "ads": [
+  {
+   "id": "rg-20261217-10",
+   "institution": "İstanbul Gelişim Üniversitesi Rektörlüğü",
+   "title": "Akademik Personel Alım İlanı (Profesör, Doçent, Doktor Öğretim Üyesi)",
+   "city": "İstanbul",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-10.pdf",
+   "publishedAt": "2026-12-17",
+   "deadline": "2026-12-31",
+   "deadlineEstimated": false,
+   "positions": 7,
+   "text": "Üniversitemize; 2547 sayılı Yükseköğretim Kanunu \"Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği” ve “İstanbul Gelişim Üniversitesi Öğretim Üyeliğine Atama ve Yükseltilme Ölçütleri” hükümlerinde aranan koşulları yerine getirmiş olmak kaydı ile aylık ve özlük hakları yönünden 4857 Sayılı İş Kanunu hükümlerine tabi olarak aşağıda belirtilen bölümlere öğretim üyeleri alınacaktır. İlana konu olan kadrolar tam zamanlıdır. 2547 sayılı Kanunun 26. maddesinde belirtilen şartları taşıyan Profesör adaylarının; nüfus cüzdanı fotokopisi, 2 adet fotoğraf, YÖK formatlı özgeçmiş, öğrenim durumunu gösteren belgeler (onaylı suret ve yurt dışından alınan diplomalar için denklik belgesi) kadro başvuru dilekçesi, doçentlik belgesi, yayın listesi, bilimsel yayınlarını, kongre ve konferans tebliğleri ile bunlara yapılan atıfları, yönetimlerinde devam eden ve biten doktora ve yüksek lisans çalışmalarını, Üniversite Yönetimine katkılarını kapsayan belge ve bilgileri içeren 7 (yedi) adet jüri dosyasını dijital ortamda taratılmış şekilde (PDF formatında) CD/USB flash belleğe aktarılmış şekilde İstanbul Gelişim Üniversitesi Rektörlüğüne başvurmaları gerekmektedir. 2547 sayılı Kanunun 24. maddesinde beli",
+   "source": "Resmî Gazete"
+  },
+  {
+   "id": "rg-20261217-11",
+   "institution": "Samsun Üniversitesi Rektörlüğü",
+   "title": "Öğretim Üyesi Alım İlanı",
+   "city": "Samsun",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-11.pdf",
+   "publishedAt": "2026-12-17",
+   "deadline": "2027-01-11",
+   "deadlineEstimated": false,
+   "positions": 2,
+   "text": "Üniversitemiz akademik birimlerine 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesi, 2547 sayılı Yükseköğretim Kanunu ve bu kanuna dayalı olarak çıkartılan ilgili Yönetmelik ile Samsun Üniversitesi Akademik Yükseltme ve Atama Ölçütleri Yönergesi hükümleri çerçevesinde öğretim üyesi alınacaktır. Doçent ve Doktor Öğretim Üyesi Adaylarından; • Başvuru Formu (http://www.samsun.edu.tr internet adresinden yapılacak duyurudan temin edilecektir.) • Asgari Koşulların Sağlandığına İlişkin Beyanname ve Çalışmalar Formu (http://www.samsun.edu.tr internet adresinden yapılacak duyurudan temin edilecektir.) • KVKK kapsamında “Aday Aydınlatma Metni Öğretim Üyesi Formu” (http://www.samsun.edu.tr internet adresinden yapılacak duyurudan temin edilecektir.) • Özgeçmiş, • Kimlik fotokopisi, • Adli Sicil Kaydı, • Erkek adayların askerlik durumlarına ilişkin belgenin aslı veya onaylı kopyası, • Lisans, yüksek lisans, doktora belgesi (Doktora ve Doçent ünvanı yurtdışından alınmış ise denkliğinin Üniversitelerarası Kurul tarafından onaylandığını gösterir belgenin eklenmesi gerekmektedir.) • Yabancı dil belgesi, • 2 (iki) adet fotoğraf, • Herhangi bir kamu kurumunda çalışanların (daha önce çalışıp ayr",
+   "source": "Resmî Gazete"
+  },
+  {
+   "id": "rg-20261217-4",
+   "institution": "Sağlık Bakanlığı Sağlık Bilgi Sistemleri Genel Müdürlüğü",
+   "title": "Sözleşmeli Bilişim Personeli Alım İlanı",
+   "city": "Tüm Türkiye",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-4.pdf",
+   "publishedAt": "2026-12-17",
+   "deadline": "2026-12-31",
+   "deadlineEstimated": true,
+   "positions": 4,
+   "text": "Sağlık Bilgi Sistemleri Genel Müdürlüğü emrinde istihdam edilmek üzere 375 sayılı Kanun Hükmünde Kararnamenin Ek 6’ncı maddesi ile 31/12/2008 tarihli ve 27097 sayılı Resmi Gazete'de yayımlanan Kamu Kurum ve Kuruluşlarının Büyük Ölçekli Bilgi İşlem Birimlerinde Sözleşmeli Bilişim Personeli İstihdamına İlişkin Esas ve Usuller Hakkında Yönetmelik’in 8’inci maddesi uyarınca, sözlü ve uygulamalı mülakat sonucunda oluşacak başarı sırasına göre 9 (dokuz) sözleşmeli bilişim personeli alınacaktır. 2025 veya 2026 yıllarında yapılan Kamu Personeli Seçme Sınavında (KPSS) alınan KPSSP3 puanının yüzde yetmişi (%70) ile 17/12/2021 tarihi ve sonrasında yapılan İngilizce dilinde Yabancı Dil Bilgisi Seviye Tespit Sınavı (YDS) veya buna denkliği Yükseköğretim Kurulunca kabul edilen geçerlilik süresi dolmamış YDS dengi puanın yüzde otuzunun (%30) toplamı esas alınarak yapılacak sıralamaya göre en yüksek puanlıdan başlanarak sözleşmeli bilişim personeli pozisyonunun 5 (beş) katı aday, Sağlık Bilgi Sistemleri Genel Müdürlüğü tarafından 20/01/2027 - 29/01/2027 tarihleri arasında gerçekleştirilecek sözlü ve uygulamalı mülakata çağrılacaktır. KPSSP3 puanı olmayan veya belge ibraz etmeyen adayın KPSSP3 puan",
+   "source": "Resmî Gazete"
+  },
   {
    "id": "rg-20261216-10",
    "institution": "İstanbul Rumeli Üniversitesi Rektörlüğü",
@@ -115,19 +154,6 @@
    "deadlineEstimated": false,
    "positions": 1,
    "text": "Üniversitemizin aşağıda belirtilen birimlerine, 2547 sayılı Kanun ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği’nin ilgili maddeleri ile Üniversitemiz Akademik Yükseltilme ve Atanma Yönergesi hükümleri uyarınca, 657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen şartları sağlamış olmak koşuluyla öğretim üyesi alınacaktır. Başvuru süresi ilanın yayım tarihinden itibaren on beş (15) gündür. e-Devlet üzerinden alınan karekodlu belgeler başvurularda kabul edilecektir. Yurt dışından alınan diplomaların Üniversitelerarası Kurulca denkliğinin onaylanmış olması gerekmektedir. İdare uygun gördüğü takdirde ilanın her aşamasını değiştirebilir veya iptal edebilir. Başvuru Başlangıç Tarihi : 16.12.2026 Son Başvuru Tarihi : 30.12.2026 • Öğretim Üyesi kadrolarına başvurular: Üniversite Bilgi Yönetim Sistemi üzerinden başvuru dilekçesi, nüfus cüzdanı fotokopisi, 1 (bir) adet fotoğraf, öğrenim belgeleri, yabancı dil belgesi, özgeçmiş ve eserler listesi, Üniversitemiz Akademik Yükseltilme ve Atanma Yönergesine göre hazırlanmış puan tablosu, bilimsel çalışma ve yayınların eklenmesi suretiyle https://ubys.ibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris?sistemgiristip=1 link",
-   "source": "Resmî Gazete"
-  },
-  {
-   "id": "rg-20261216-17",
-   "institution": "Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi Rektörlüğü",
-   "title": "Öğretim Elemanı Alım İlanı",
-   "city": "Tüm Türkiye",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-17.pdf",
-   "publishedAt": "2026-12-16",
-   "deadline": "2026-12-16",
-   "deadlineEstimated": false,
-   "positions": null,
-   "text": "Üniversitemizin aşağıda yazılı birimlerine; Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik, 2547 sayılı Yükseköğretim Kanunu ve 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesi uyarınca Öğretim Görevlisi alınacaktır. Adaylar, Üniversite Bilgi Yönetim Sistemi (ÜBYS) üzerinden (http://ubys.tibu.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris) çevrim içi başvuru yoluyla müracaat edeceklerdir. Başvuru süreci hakkında adaylar, 0 212 702 1453 numaralı telefondan veya personel@tibu.edu.tr elektronik posta adresinden destek alabilecektir. Başvuru Başlama Tarihi 16 Aralık 2026 Son Başvuru Tarihi 30 Aralık 2026 (Saat 23:59) Ön Değerlendirme Tarihi 06 Ocak 2027 Giriş Sınavları Giriş sınavı tarihi ön değerlendirme sonucunda ilan edilecektir. Sonuçların İlan Edileceği Adres https://tibu.edu.tr/ İlan Kadro ALES Birim/Bölüm/Anabilim Dalı Adet Derece Açıklama Puan No Ünvanı Puanı Türü -Bilgisayar Mühendisliği Lisans mezunu olmak. Tezli Yüksek Lisans yapmış olmak. Rektörlük Ortak Dersler Bölümü Öğr. Gör -Yükseköğretim Kurulu tarafından geçerliliği kabul edilen Ortak Dersler A",
    "source": "Resmî Gazete"
   },
   {
@@ -1054,32 +1080,6 @@
    "source": "Resmî Gazete"
   },
   {
-   "id": "rg-20261202-1",
-   "institution": "Acıbadem Mehmet Ali Aydınlar Üniversitesi Rektörlüğü",
-   "title": "İptal İlanı",
-   "city": "Aydın",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-1.pdf",
-   "publishedAt": "2026-12-02",
-   "deadline": "2026-12-16",
-   "deadlineEstimated": true,
-   "positions": null,
-   "text": "12.11.2026 tarih ve 33428 sayılı Resmî Gazete’de yayımlanan akademik personel ilanımızda yer alan Sağlık Hizmetleri Meslek Yüksekokulu Patoloji Laboratuvar Teknikleri Programı Öğretim Görevlisi ilanı, Yüksekokulumuzun 2026-2027 Eğitim Öğretim yılı müfredatında değişiklik yapmama kararı alması ve mevcut öğretim elemanı sayısının ders yükünü karşılayacak düzeyde olması sebebiyle iptal edilmiştir. Bölüm/ Sonuçların İlanın Kadro Başvuru Başvuru Ünvanı Anabilim Dalı/ Açıklanacağı İnternet İlan Özel Şart Çıkacağı Birim Sayısı Şekli Yeri Program Adresi - Biyoloji alanında tezli yüksek Sağlık Sağlık lisans mezunu olmak, Patoloji Öğr. Hizmetleri Şahsen/ Hizmetleri - Geçirimli ve taramalı elektron Laboratuvar 1 www.acibadem.edu.tr Gör. Meslek Posta Meslek mikroskobu incelemelerine yönelik Teknikleri Yüksekokulu Yüksekokulu hazırlık ve kullanım konusunda uygulamalı deneyime sahip olmak. İlan olunur. 12461/1-1",
-   "source": "Resmî Gazete"
-  },
-  {
-   "id": "rg-20261202-16",
-   "institution": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı",
-   "title": "Alan Uzmanı Alım İlanı",
-   "city": "Tüm Türkiye",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261202-4-16.pdf",
-   "publishedAt": "2026-12-02",
-   "deadline": "2026-12-16",
-   "deadlineEstimated": true,
-   "positions": null,
-   "text": "1- Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı’nda istihdam edilmek üzere, 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi ve 06.06.1978 tarihli ve 7/15754 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan “Sözleşmeli Personel Çalıştırılmasına İlişkin Esaslar” kapsamında azami 11 Alan Uzmanı alınacaktır. 1- Türkiye Cumhuriyeti vatandaşı olmak veya Mavi Kart sahibi olmak. 2- 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinin birinci fıkrasının (A) bendinin (4), (5), (6) ve (7) numaralı alt bentlerinde yer alan şartları taşımak. a) Kamu haklarından mahrum bulunmamak. b) Türk Ceza Kanununun 53 üncü maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık suçlarından mahkûm olmamak. c) Erkek adaylar için son başvuru tarihi itibarıyla; askerlikle ilgisi bulunma",
-   "source": "Resmî Gazete"
-  },
-  {
    "id": "rg-20261202-17",
    "institution": "Çukurova Üniversitesi Rektörlüğü",
    "title": "Öğretim Görevlisi Alım İlanı",
@@ -1116,19 +1116,6 @@
    "deadlineEstimated": false,
    "positions": null,
    "text": "Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanunun 31. ve 50/d maddeleri ile \"Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik\" hükümleri uyarınca Öğretim Görevlisi ve Araştırma Görevlisi alınacaktır. Başvuru başlangıç tarihi 02.12.2026 Başvuru şekli Sadece on-line başvuru ile Son başvuru tarihi 16.12.2026 Sonuçların ilan edileceği internet adresi www.yalova.edu.tr Ön değerlendirme açıklama tarihi 18.12.2026 https://ubs.yalova.edu.tr/HRM/AkademikBasvuru/PersonelBasvuru/Giris Giriş sınav tarihi 23.12.2026 Başvuru yeri ve İletişim numarası Tel. 0226 815 5402 - 0226 815 5406 Nihai değerlendirme açıklama tarihi 25.12.2026 Hukuk İdare Hukuku Araştırma Hukuk Fakültesi mezunu olmak. Kamu Hukuku 1 Kamu Hukuku 4 1 70 55 Fakültesi Anabilim Dalı Görevlisi alanında tezli yüksek lisans yapıyor olmak. İlahiyat Fakültesi mezunu olmak. Temel İslam İlahiyat Temel İslam Hadis Anabilim Araştırma 2 5 1 70 55 Bilimleri Bölümü, Hadis Ana Bilim Dalında Fakültesi Bilimleri Dalı Görevlisi tezli yüksek lisans yapıyor olmak. İlahiyat Fakültesi mezunu olmak. İslam T",
-   "source": "Resmî Gazete"
-  },
-  {
-   "id": "rg-20261201-11",
-   "institution": "İstanbul Bilgi Üniversitesi Rektörlüğü",
-   "title": "Öğretim Üyesi Alım İlanı",
-   "city": "İstanbul",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261201-4-11.pdf",
-   "publishedAt": "2026-12-01",
-   "deadline": "2026-12-16",
-   "deadlineEstimated": false,
-   "positions": 1,
-   "text": "Üniversitemizin aşağıda belirtilen kadrolarına, 2547 sayılı Yükseköğretim Kanunu’nun ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği’nin ilgili maddeleri uyarınca Öğretim Üyesi alınacaktır. Sıra Bölüm/Program/ Kadro Fakülte Ünvan Aranan Kriterler İlan Takvimi (İngilizce) YDS / Eşdeğeri No Anabilim Dalı Sayısı Çocuk Gelişimi veya Ruh Sağlığı ve Hastalıkları alanında Sağlık Bilimleri Çocuk Gelişimi Lisans doçentliğini almış olmak, gelişim psikolojisi ve travma Duyuru Başlama Tarihi: 01.12.2026 (İngilizce) YDS / Eşdeğeri: 1 Profesör 1 Fakültesi Programı alanında bilimsel yayınları bulunmak, bu alanlarda Son Başvuru Tarihi: 16.12.2026 Asgari 70 yükseköğretim kurumlarında ders vermiş olmak. Sağlık Bilimleri Hemşirelik Lisans Dr. Öğr. Hemşirelik Esasları alanında yüksek lisans ve doktora Duyuru Başlama Tarihi: 01.12.2026 (İngilizce) YDS / Eşdeğeri: 2 1 Fakültesi Programı Üyesi yapmış olmak. Son Başvuru Tarihi: 16.12.2026 Asgari 60 İşletme, Uluslararası İşletmecilik, İşletme Mühendisliği, Yönetim Bilişim Sistemleri veya Teknoloji Yönetimi Uluslararası Ticaret ve alanlarından birinde doktora derecesine sahip olmak; veri Dr. Öğr. Duyuru Başlama Tarihi: 01.12.2026 (İngilizce) YDS / Eş",
    "source": "Resmî Gazete"
   },
   {
