@@ -1,8 +1,7 @@
 {
- "updatedAt": "2026-12-21T10:24:02.872Z",
+ "updatedAt": "2026-12-22T02:51:59.245Z",
  "source": "Resmî Gazete – Çeşitli İlânlar",
  "days": [
-  "2026-11-30",
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
@@ -23,9 +22,62 @@
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
  "ads": [
+  {
+   "id": "rg-20261222-1",
+   "institution": "Ankara Sosyal Bilimler Üniversitesi Rektörlüğü",
+   "title": "İptal İlanı",
+   "city": "Ankara",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-1.pdf",
+   "publishedAt": "2026-12-22",
+   "deadline": "2027-01-05",
+   "deadlineEstimated": true,
+   "positions": null,
+   "text": "06.11.2026 tarihli ve 33422 sayılı Resmî Gazete’de yayımlanan Öğretim Elemanı Alım ilanımızın aşağıda belirtilen 2026-ÖG1 ve 2026-ÖG2 numaralı kadrolar iptal edilmiştir. Bilgisayar Mühendisliği, Yazılım Mühendisliği, Bilişim Sistemleri Mühendisliği, Yapay Zekâ Mühendisliği Öğretim bölümünden lisans mezunu olmak. Bilgi İşlem Daire Görevlisi 70 Bilgisayar Mühendisliği, Yazılım 2026-ÖG1 Rektörlük 1 6 65 Başkanlığı (Uygulamalı (SAY) Mühendisliği, Bilişim Sistemleri Birim) Mühendisliği, Yapay Zekâ Mühendisliği, İşletme veya Yönetim alanlarından birinde tezli yüksek lisans yapmış olmak. Grafik Tasarımı veya Görsel İletişim ve Tasarımı bölümlerinin biriden lisans ve Öğretim 70 Basın ve yüksek lisans mezunu olmak. Adobe Görevlisi (SAY/ 2026-ÖG2 Rektörlük Kurumsal İlişkiler 1 6 65 Indesign, Adobe Illustrator, Adobe (Uygulamalı SÖZ/ Koordinatörlüğü Photoshop, Math Magic, Microsoft Birim) EA) Office (Word, Excel) konularında deneyime sahip olmak.",
+   "source": "Resmî Gazete"
+  },
+  {
+   "id": "rg-20261222-13",
+   "institution": "Ağrı İbrahim Çeçen Üniversitesi Rektörlüğü",
+   "title": "Akademik Personel Alım İlanı",
+   "city": "Ağrı",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-13.pdf",
+   "publishedAt": "2026-12-22",
+   "deadline": "2027-01-06",
+   "deadlineEstimated": false,
+   "positions": 1,
+   "text": "Üniversitemize bağlı birimlerde istihdam edilmek üzere, 2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği, Üniversitemiz web sayfasında yayınlanan Öğretim Üyeliği Kadrolarına Başvuru İçin Gerekli Koşullar ve Uygulama Esaslarının ilgili maddeleri ve 657 sayılı Devlet Memurları Kanunu’nun 48. maddesinde belirtilen şartları sağlayanlardan Öğretim Üyesi alınacaktır. İlan kadrolarına uygun olmadığı anlaşılan başvurular geçersiz sayılacak olup, postadaki gecikmeler ve süresi içinde yapılmayan başvurular dikkate alınmayacaktır. Başvuru süresi ilanın Gazetede yayımlandığı tarihten itibaren başlamaktadır. Başvuru Tarihi: 22.12.2026 Son başvuru tarihi: 06.01.2027 Çarşamba günü mesai bitimi. İlanla ilgili tüm bilgilere Üniversitemizin https://www.agri.edu.tr adresinden ulaşılabilir. Adayların “FR-408 Öğretim Üyeliğine Başvuru Formu”nu (Üniversitemiz Ana Sayfası Duyurular Kısmında İlan Metni İçerisinden ulaşılabilir.) doldurarak ekinde; Özgeçmiş, Nüfus Cüzdan Fotokopisi, Fotoğraf iki (2) Adet, Askerlik Durum Belgesi (aslı veya e-Devletten alınmış karekodlu), Adli Sicil Kaydı Belgesi (aslı veya e-Devletten alınmış karekodlu), Hizmet Belgesi [(Bir kamu kurumun",
+   "source": "Resmî Gazete"
+  },
+  {
+   "id": "rg-20261222-3",
+   "institution": "Sağlık Bakanlığı",
+   "title": "Sürekli İşçi Alım İlanı",
+   "city": "Tüm Türkiye",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-3.pdf",
+   "publishedAt": "2026-12-22",
+   "deadline": "2027-01-05",
+   "deadlineEstimated": true,
+   "positions": null,
+   "text": "1. 4857 sayılı İş Kanunu ile mezkûr Kanuna dayanılarak çıkarılan, Kamu Kurum ve Kuruluşlarına İşçi Alınmasında Uygulanacak Usul ve Esaslar Hakkında Yönetmelik hükümleri uyarınca Bakanlığımız taşra teşkilatında istihdam edilmek üzere 8.939 sürekli işçi alımı yapılacaktır. 2. Adaylar, ilanlara Türkiye İş Kurumu (İŞKUR) esube.iskur.gov.tr, Sağlık Bakanlığı Yönetim Hizmetleri Genel Müdürlüğü yhgm.saglik.gov.tr ve Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı kamuilan.sbb.gov.tr adreslerinden ulaşabilirler. 3. Başvurular, Türkiye İş Kurumu (İŞKUR) esube.iskur.gov.tr adresi üzerinden 22 Aralık 2026 – 28 Aralık 2026 tarihleri arasında elektronik (online) kullanıcı girişi yapılarak alınacaktır. 4. Bakanlığımızın ihtiyaç duyduğu Klinik Destek Elemanı (Hastane), Güvenlik Görevlisi (Silahsız) ve Temizlik Görevlisi mesleklerinde alımların il düzeyinde karşılanması yoluna gidilecektir. Başvurularda kişilerin Adrese Dayalı Nüfus Kayıt Sisteminde kayıtlı olan adresleri dikkate alınacaktır. Başvurular, ilgili mevzuat hükümlerine göre Türkiye İş Kurumu (İŞKUR) tarafından alınacaktır. 5. Adaylar, ilan edilen kadrolardan yalnızca bir işyeri ve bir mesleğe başvuru yapabilecektir. 6. Sürekli işçi kadro",
+   "source": "Resmî Gazete"
+  },
+  {
+   "id": "rg-20261222-5",
+   "institution": "Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğü",
+   "title": "Müfettiş Yardımcılığı Giriş Sınavı İlanı",
+   "city": "Tüm Türkiye",
+   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-5.pdf",
+   "publishedAt": "2026-12-22",
+   "deadline": "2027-02-05",
+   "deadlineEstimated": false,
+   "positions": null,
+   "text": "Vakıflar Genel Müdürlüğü Rehberlik ve Teftiş Başkanlığında istihdam edilmek üzere, Genel İdare Hizmetleri sınıfında boş bulunan Müfettiş Yardımcılığı kadrolarına, 657 sayılı Devlet Memurları Kanununun ilgili hükümleri, 375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi ve Vakıflar Yönetmeliği uyarınca yapılacak giriş sınavı sonucunda 8 (sekiz) Müfettiş Yardımcısı alınacaktır. Alım, aşağıda belirtilen öğrenim şartını taşıyan adaylar arasından yapılacaktır. Giriş sınavına katılmak isteyen adayların aşağıdaki şartları taşımaları gerekmektedir: a) 657 sayılı Devlet Memurları Kanununun 48 inci maddesinin birinci fıkrasının (A) bendinde belirtilen genel şartları taşımak, b) Üniversitelerin en az dört yıllık lisans eğitimi veren hukuk, siyasal bilgiler, iktisat, işletme, iktisadî ve idarî bilimler fakültelerinden veya bunlara denkliği Yükseköğretim Kurulu tarafından kabul edilmiş yurt içindeki veya yurt dışındaki yükseköğretim kurumlarından mezun olmak, c) Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından 2025 ve 2026 yıllarında yapılan Kamu Personeli Seçme Sınavlarının (KPSS A Grubu) birinden KPSSP48 puan türünde en az 80 (seksen) puan almış olmak, ç) Son başvuru tarihi itibar",
+   "source": "Resmî Gazete"
+  },
   {
    "id": "rg-20261221-10",
    "institution": "Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğü",
@@ -1015,32 +1067,6 @@
    "source": "Resmî Gazete"
   },
   {
-   "id": "rg-20261207-1",
-   "institution": "Karayolları Genel Müdürlüğü",
-   "title": "Müfettiş Yardımcılığı Giriş Sınavı İlanı",
-   "city": "Tüm Türkiye",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-4-1.pdf",
-   "publishedAt": "2026-12-07",
-   "deadline": "2026-12-21",
-   "deadlineEstimated": true,
-   "positions": null,
-   "text": "Karayolları Genel Müdürlüğü Teftiş Kurulu Başkanlığında istihdam edilmek üzere Genel İdare Hizmetleri sınıfında 9’uncu derecede boş bulunan Müfettiş Yardımcısı kadrosuna, Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı tarafından yapılan Kamu Personeli Seçme Sınavı ve Genel Müdürlüğümüzce gerçekleştirilecek Müfettiş Yardımcılığı Giriş Sözlü Sınavı sonuçlarına göre, üniversitelerin ilgili fakültelerinin inşaat mühendisliği bölümü mezunları arasından 1 (bir); hukuk, iktisat, siyasal bilgiler, işletme, iktisadi ve idari bilimler fakülteleri mezunları arasından 1 (bir) olmak üzere toplam 2 (iki) Müfettiş Yardımcısı alınacaktır. Kamu Personeli Seçme Sınavı ve Kurumca yapılacak Giriş Sözlü Sınavı sonucunda, her bölüm için ayrılan müfettiş yardımcısı kontenjanından daha az sayıda adayın sınavı kazanması halinde, kullanılmayan kontenjan Sınav Kurulu Kararı ile sınav kapsamındaki diğer bölüm mezunları için kullanılabilir. 1.1-657 Sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde yer alan şartları taşımak, 1.2-Üniversitelerin en az 4 yıllık lisans eğitimi veren ilgili fakültelerinin inşaat mühendisliği bölümü ile hukuk, iktisat, siyasal bilgiler, işletme, iktisadi ve idari bilimler fakült",
-   "source": "Resmî Gazete"
-  },
-  {
-   "id": "rg-20261207-2",
-   "institution": "Tarım ve Orman Bakanlığı",
-   "title": "Tarım ve Orman Uzman Yardımcılığı Yarışma Sınav İlanı",
-   "city": "Tüm Türkiye",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-4-2.pdf",
-   "publishedAt": "2026-12-07",
-   "deadline": "2026-12-21",
-   "deadlineEstimated": true,
-   "positions": null,
-   "text": "Tarım ve Orman Bakanlığında, Genel İdare Hizmetleri Sınıfından 8 inci ve 9 uncu derece kadrolara atanmak üzere, “Tarım ve Orman Uzman Yardımcısı Nitelik Tablosu”nda belirtilen alanlarda ve sayılarda, yarışma sınavı ile toplam 24 (yirmidört) Tarım ve Orman Uzman Yardımcısı alınacaktır. Yarışma sınavı yazılı ve sözlü olmak üzere iki aşamalı yapılacaktır. Her aday “Tarım ve Orman Uzman Yardımcısı Nitelik Tablosu”nda belirtilen alanlardan sadece birine başvurabilecektir. İlan metninde belirtilmeyen hususlar hakkında ilgili mevzuat hükümlerine göre işlem yapılacaktır. 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinin birinci fıkrasının (A) bendinde yer alan genel şartları taşımak. Son başvuru tarihi itibarıyla, 2025 ve 2026 yıllarında yapılan Kamu Personeli Seçme Sınavı (KPSS) sonuçları esas alınmak suretiyle, “Tarım ve Orman Uzman Yardımcısı Nitelik Tablosu”nda yer alan her bölüm için karşılarında belirtilen KPSS puan türünden asgari 70 (yetmiş) puan almış olmak. Son başvuru tarihi itibarı ile son beş yıl içinde İngilizce, Rusça veya Çince dillerinden Yabancı Dil Bilgisi Seviye Tespit Sınavı (YDS) / Elektronik Yabancı Dil Bilgisi Seviye Tespit Sınavından (e-YDS) en az (D) düzey",
-   "source": "Resmî Gazete"
-  },
-  {
    "id": "rg-20261207-5",
    "institution": "Gebze Teknik Üniversitesi Rektörlüğü",
    "title": "Öğretim Elemanı Alım İlanı",
@@ -1054,19 +1080,6 @@
    "source": "Resmî Gazete"
   },
   {
-   "id": "rg-20261207-6",
-   "institution": "Yeditepe Üniversitesi Rektörlüğü",
-   "title": "Öğretim Üyesi Alım İlanı",
-   "city": "İstanbul",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261207-4-6.pdf",
-   "publishedAt": "2026-12-07",
-   "deadline": "2026-12-21",
-   "deadlineEstimated": false,
-   "positions": 1,
-   "text": "Üniversitemizin aşağıda belirtilen birimlerinde açık bulunan Profesör ve Doktor Öğretim Üyesi kadrolarına 2547 sayılı Yükseköğretim Kanununun 26. 24. ve 23. maddesi ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ile Yeditepe Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Yönergesinin ilgili maddeleri hükümlerine göre tam zamanlı statüde Öğretim Üyeleri alınacaktır. Mühendislik ve Doğa Deneysel yüksek enerji fiziği alanında bilimsel çalışmalar yapmış Fizik Bölümü Profesör 1 Bilimleri Fakültesi olmak ve uluslararası araştırma projelerinde görev almış olmak. CODA gerekliliklerinde eğitim-öğretim yapabilme, bilgi, beceri, görgü Ağız, Diş ve Çene Cerrahisi ve yeteneğine sahip olabilmesi, Diş Hekimliği Fakültesi Profesör 1 Ana Bilim Dalı Lisans ve lisansüstü eğitimde Türk ve yabancı uyruklu öğrencilere rehberlik edebilecek yeterlilikte olmak, Beslenme ve Diyetetik alanında doçent unvanı almış olmak, Sağlık Bilimleri Fakültesi Beslenme Diyetetik Bölümü Profesör 1 Eğitim dili İngilizce olan bir programda en az 10 yıl ders verme tecrübesine sahip olmak. YDS, YÖKDİL, TOEFL, e-TEP veya eşdeğeri İngilizce sınavlarından Profesör/Doçent/ YDS/YÖKDİL karşılığı en az 85 puan almış olm",
-   "source": "Resmî Gazete"
-  },
-  {
    "id": "rg-20261205-15",
    "institution": "Bolu İli Gerede Belediye Başkanlığı",
    "title": "İlk Defa Atanmak Üzere Zabıta Memuru Alım İlanı",
@@ -1077,19 +1090,6 @@
    "deadlineEstimated": false,
    "positions": 2,
    "text": "Bolu ili Gerede Belediye Başkanlığı bünyesinde, 657 sayılı Devlet Memurları Kanununa tabi olarak istihdam edilmek üzere; Belediye Zabıta Yönetmeliği hükümlerine göre aşağıda unvanı, sınıfı, derecesi, adedi, nitelikleri, KPSS puan türü, KPSS taban puanı ve diğer şartları taşımak kaydıyla belirtilen boş kadrolara açıktan atama yoluyla zabıta memuru alımı yapılacaktır. Sıra Kadro Hizmet Kadro Kadro Niteliği Cinsiyeti Puan Taban No Unvanı Sınıfı Derecesi Adedi Türü Puanı -Ortaöğretim kurumlarının Halkla İlişkiler, Halkla İlişkiler ve Organizasyon Zabıta Hizmetleri, Kimya 1 GİH 11 1 Kadın/Erkek P94 70 Memuru Teknolojisi alanlarının herhangi birinden mezun olmak. -En az (B) sınıfı sürücü belgesine sahip olmak. Belediyemizin yukarıda belirtilen boş zabıta memuru kadroları için yapılacak başvurularda aranan genel ve özel şartlar aşağıda belirtilmiştir. İlan edilen boş zabıta memuru kadrolarına atanmak için başvuracak adayların, 657 sayılı Devlet Memurları Kanununun 40 ıncı maddesi ile 48 inci maddesinin birinci fıkrasının (A) bendinde belirtilen aşağıdaki genel şartlara sahip olmaları gerekmektedir; a) Türk vatandaşı olmak, b) Kamu haklarından mahrum bulunmamak, c) Türk Ceza Kanununun 53 ü",
-   "source": "Resmî Gazete"
-  },
-  {
-   "id": "rg-20261204-19",
-   "institution": "Haliç Üniversitesi Rektörlüğü",
-   "title": "Öğretim Üyesi Alım İlanı",
-   "city": "İstanbul",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261204-4-19.pdf",
-   "publishedAt": "2026-12-04",
-   "deadline": "2026-12-21",
-   "deadlineEstimated": false,
-   "positions": 1,
-   "text": "Üniversitemizin aşağıda belirtilen akademik birimlerine 2547 sayılı Yükseköğretim Kanunu ve Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği ve Haliç Üniversitesi Akademik Yükseltme ve Atama Yönergesinin ilgili maddeleri uyarınca, Üniversitemizin Akademik Birimine tam zamanlı öğretim üyesi alınacaktır. Başvuru için; • Başvuru Dilekçesi (İletişim Bilgilerinin yer alacağı) • Yayın Listesi ile Bilimsel Yayın ve Akademik Faaliyetleri İçeren YÖK Formatlı Özgeçmiş • Resmi Kurumlarca Onaylanmış ya da e-Devlet üzerinden alınan Lisans, Yüksek Lisans, Doktora (Uzmanlık/Sanatta Yeterlik) Belgeleri • YDS veya Yükseköğretim Kurulu Tarafından Eşdeğerliği Kabul Edilen Yabancı Dil (İngilizce) Belgesi • Yurt Dışından Alınan Diplomalar İçin Onaylı Denklik Belgesi • Kimlik Kartı Fotokopisi • 1 Adet Vesikalık Fotoğraf • Adli Sicil Belgesi • Yükseltme ve Atama Formu (Aşağıda 2. maddede açıklandı) İstenilen belgeler PDF Formatında ilanın başvuru süresi içerisinde ; 1. Profesör ve Doçent Başvuruları akademikilan@halic.edu.tr e-posta adresine gönderilebilir. Şahsen başvurular için; Haliç Üniversitesi Rektörlüğü Yazı İşleri Müdürlüğü- Güzeltepe Mahallesi, 15 Temmuz Şehitler Caddesi, No: 14/12 34060 Eyüp",
    "source": "Resmî Gazete"
   },
   {
@@ -1129,45 +1129,6 @@
    "deadlineEstimated": false,
    "positions": 2,
    "text": "Üniversitemizin aşağıda belirtilen birimlerine 2547 sayılı Yükseköğretim Kanununun ilgili maddeleri ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik”in ilgili hükümleri uyarınca öğretim görevlisi (uygulamalı birim/ders verecek) alınacaktır. İlan Tarihi : 02.12.2026 Son Başvuru Tarihi : 16.12.2026 (mesai bitimi itibari ile) Ön Değerlendirme : 21.12.2026 Sınav Giriş Tarihi : 24.12.2026 Sonuç Açıklama Tarihi : 28.12.2026 Başvuru Şekli : Şahsen veya posta Sonuçların İlan Edileceği İnternet Adresi : www.cu.edu.tr Başvuru Yeri : İlan edilen kadro biriminin Fakülte Dekanlıkları/Yüksekokul Müdürlükleri 1-657 sayılı Devlet Memurları Kanununun 48 inci maddesinde belirtilen şartları taşımak, 2- ALES’ten en az 70 puan almış olmak. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve nihai değerlendirme aşamalarında ALES puanı 70 olarak kabul edilir. 3-Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Yükseköğretim kurumların",
-   "source": "Resmî Gazete"
-  },
-  {
-   "id": "rg-20261130-10",
-   "institution": "Kütahya Dumlupınar Üniversitesi Rektörlüğü",
-   "title": "Öğretim Elemanı Alım İlanı",
-   "city": "Kütahya",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-10.pdf",
-   "publishedAt": "2026-11-30",
-   "deadline": "2026-12-24",
-   "deadlineEstimated": false,
-   "positions": null,
-   "text": "Üniversitemizin çeşitli birimlerine 2547 sayılı Yükseköğretim Kanunu’nun 31. maddesi ile “Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik” hükümleri uyarınca Öğretim Görevlisi alınacaktır. Başvurular ilanın Resmi Gazete'de yayımlandığı tarihten itibaren 15 gün içerisinde sadece online olarak (https://ilan.dpu.edu.tr/) adresinden kabul edilecek ve bu link üzerinden işlemler yürütülecektir. Sistem üzerinden tamamlanmayan taslak durumundaki başvurular, belirtilen şartları taşımayan, eksik bilgi/belgesi olan adayların başvuruları kabul edilmeyecektir. (Online olarak yapılan başvurular için istenen tüm bilgi ve belgeler gerektiğinde Rektörlüğümüzce adaylardan fiziksel olarak istenebilecektir.) Genel şartlar (1) a) 657 sayılı Devlet Memurları Kanunu’nun 48’inci maddesinde belirtilen şartları taşımak, b) ALES’ten en az 70, Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavından en az 50 puan veya eşdeğerliği kabul edilen bir sınavdan bu puan muadili bir puan almış olmak gerekir. Merkezi sınav muafiyetinden yararlanmayı talep edenlerin ön değerlendirme ve",
-   "source": "Resmî Gazete"
-  },
-  {
-   "id": "rg-20261130-4",
-   "institution": "Nuh Naci Yazgan Üniversitesi Rektörlüğü",
-   "title": "Öğretim Üyesi Alım İlanı",
-   "city": "Kayseri",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-4.pdf",
-   "publishedAt": "2026-11-30",
-   "deadline": "2026-12-24",
-   "deadlineEstimated": false,
-   "positions": 2,
-   "text": "2547 sayılı Yükseköğretim Kanunu, Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliğinin ilgili hükümleri ile Nuh Naci Yazgan Üniversitesi Öğretim Üyeliğine Yükseltilme ve Atanma Kriterlerine İlişkin Usul ve Esaslardaki aranan koşulları yerine getirmiş olmak kaydı ile Üniversitemizin aşağıda belirtilen birimlerine öğretim üyesi alınacaktır. İlana konu olan kadrolar tam zamanlıdır. Profesör kadrosuna başvuracakların, bir dilekçenin ekinde, noter veya resmi kurumlarca onaylanmış lisans, yüksek lisans, doktora belgeleri, doçentlik belgesi, doçentlik yabancı dil başarı belgesi, yurt dışından alınan diplomalar için denklik belgesi, nüfus cüzdanının tasdikli fotokopisi, adli sicil belgesi veya adayın beyanı, iki adet fotoğraf, özgeçmiş (YÖK formatlı), bilimsel yayınlarını kongre ve konferans tebliğleri ile bunlara yapılan atıfları, sanat eserlerini, icralarını ve bunlara ilişkin dokümanı, eğitim-öğretim faaliyetlerini, yönetimlerinde devam eden ve biten doktora, sanatta yeterlik veya yüksek lisans çalışmalarını, üniversite veya yüksek teknoloji enstitüsüne katkılarını kapsayan dosyayı Üniversite Rektörlüğü’ne altı nüsha olarak teslim etmeleri gerekmektedir. Adaylar bu başvurularında Öğre",
-   "source": "Resmî Gazete"
-  },
-  {
-   "id": "rg-20261130-7",
-   "institution": "Burdur Mehmet Akif Ersoy Üniversitesi Rektörlüğü",
-   "title": "Öğretim Elemanı Alım İlanı",
-   "city": "Burdur",
-   "url": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/11/20261130-4-7.pdf",
-   "publishedAt": "2026-11-30",
-   "deadline": "2026-12-24",
-   "deadlineEstimated": false,
-   "positions": 2,
-   "text": "Üniversitemiz birimlerine, 2547 sayılı Kanun’un ilgili maddeleri, 657 sayılı Kanun’un 48. maddesi ile Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmeliğin ilgili hükümleri uyarınca öğretim görevlisi ve araştırma görevlisi alınacaktır. Sınav Takvimi İlk Başvuru Tarihi : 30.11.2026 Son Başvuru Tarihi : 14.12.2026 Ön Değerlendirme İlan Tarihi : 17.12.2026 Giriş Sınavı Tarihi : 21.12.2026 Sonuç Açıklama Tarihi : 24.12.2026 Genel Şartlar ve Açıklamalar: 1.Başvuru süresi ilanın Resmi Gazete’de yayımlandığı tarihten itibaren 15 (on beş) gündür. 2.Başvurular, ilana çıkılan kadronun bulunduğu birimlere şahsen veya posta yoluyla yapılacaktır. Süresi içinde yapılmayan başvurular, eksik belgeli dosyalar ve postadaki gecikmeler dikkate alınmayacaktır. 3.Adayların, 657 sayılı Devlet Memurları Kanunu’nun 48 inci maddesinde belirtilen şartları taşıması gerekmektedir. 4.Öğretim görevlisi kadrosuna başvuracak adaylarda en az tezli yüksek lisans derecesine sahip olmak veya lisans ve yüksek lisans derecesini birlikte veren programlardan mezun olmak şartı aranır. 5.ALES’ten en az 70, Yüksek",
    "source": "Resmî Gazete"
   }
  ]
